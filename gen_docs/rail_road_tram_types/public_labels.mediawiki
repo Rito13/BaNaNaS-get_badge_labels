@@ -1492,7 +1492,7 @@
 |-
 | ELOW || [https://bananas.openttd.org/package/newgrf/44450601 Unspooled] || 2021-03-02 || Rough Electric Tramway Construction || 1 || 44450601
 |-
-| ELRL || [https://github.com/OpenTTD/OpenTTD/commit/1739024 OTTD] || 2007-05-26 || Electrified rail || 16 || 415a1001 4242444c 43530201 44444401 44450401 44450601 47524305 51546501 54574609 55464950 55464988 55464989 59580100 595aaa05 5f5f0200 5f5f0204
+| ELRL || [https://github.com/OpenTTD/OpenTTD/commit/1739024 OTTD] || 2007-05-26 || Electrified rail || 17 || 415a1001 4242444c 43530201 44444401 44450401 44450601 47524305 4d510701 51546501 54574609 55464950 55464988 55464989 59580100 595aaa05 5f5f0200 5f5f0204
 |-
 | EMLR || [https://bananas.openttd.org/package/newgrf/44450601 Unspooled] || 2021-03-02 || Modern Light Railway with Catenary Construction || 1 || 44450601
 |-
@@ -1538,7 +1538,7 @@
 |-
 | QTM1 || [https://bananas.openttd.org/package/newgrf/51546501 Quast65's TramTrackSet] || 2023-05-30 || Highspeed Electric Tramway Construction || 1 || 51546501
 |-
-| RAIL || [https://bananas.openttd.org/package/newgrf/44450401 Docklands] || 2021-02-14 || Tramway || 15 || 415a1001 4242444c 44444401 44450401 44450601 47524305 51546501 54574609 55464950 55464988 55464989 59580100 595aaa05 5f5f0200 5f5f0204
+| RAIL || [https://bananas.openttd.org/package/newgrf/44450401 Docklands] || 2021-02-14 || Tramway || 16 || 415a1001 4242444c 44444401 44450401 44450601 47524305 4d510701 51546501 54574609 55464950 55464988 55464989 59580100 595aaa05 5f5f0200 5f5f0204
 |-
 | RLOW || [https://bananas.openttd.org/package/newgrf/44450601 Unspooled] || 2021-03-02 || Rough Tramway Construction || 1 || 44450601
 |-
