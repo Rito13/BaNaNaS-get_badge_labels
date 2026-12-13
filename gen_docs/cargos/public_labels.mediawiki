@@ -28,7 +28,7 @@
 |-
 | BAKE || [https://bananas.openttd.org/package/newgrf/47475154 OTIS - One Tile Industry Set] || 2022-04-13 || Flour || 3 - 43495253 494d4101 4a4b8808: [PieceGoods, CoveredBulk, PowderBulk, Potable]<br>1 - 47475154: [OpenBulk, PieceGoods, CoveredBulk, PowderBulk]" || 4 || 43495253 47475154 494d4101 4a4b8808
 |-
-| BATT || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Batteries || 3 - 47440101 56420303 OpenTTD: [PieceGoods]" || 3 || 47440101 56420303 OpenTTD
+| BATT || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Batteries || 4 - 47440101 53445801 56420303 OpenTTD: [PieceGoods]" || 4 || 47440101 53445801 56420303 OpenTTD
 |-
 | BDMT || [https://bananas.openttd.org/package/newgrf/f1250005 FIRS Industries 1] || 2015-09-30 || Building Materials || 22 - 31ff0502 31ff0503 31ff0504 31ff0505 41445201 47470104 47470105 47470160 47471080 47472017 47472030 47472031 47475154 47476001 4a448807 4b4b0001 4d471001 4d471002 4e445903 f1250005 f1250006 f1250007: [OpenBulk, PieceGoods]<br>7 - 43495253 4d433501 4f540001 54540401 f1250008 f1250009 f1250010: [PieceGoods, CoveredBulk, Flatbed, Non-Potable]<br>2 - 494d4101 4a4b8808: [PieceGoods, CoveredBulk, Flatbed, PowderBulk, Non-Potable]<br>2 - 4d656f9f 4f495431: [PieceGoods, CoveredBulk]<br>2 - 55440100 56420303: [PieceGoods]<br>1 - 4e4d1113: [OpenBulk, PieceGoods, CoveredBulk]" || 37 || 31ff0502 31ff0503 31ff0504 31ff0505 41445201 43495253 47470104 47470105 47470160 47471080 47472017 47472030 47472031 47475154 47476001 494d4101 4a448807 4a4b8808 4b4b0001 4d433501 4d471001 4d471002 4d656f91 4d656f9f 4e445903 4e4d1113 4f495431 4f540001 54540401 55440100 56420303 f1250005 f1250006 f1250007 f1250008 f1250009 f1250010
 |-
@@ -42,7 +42,7 @@
 |-
 | BOOM || [https://bananas.openttd.org/package/newgrf/f1250007 FIRS Industries 3] || 2019-02-18 || Explosives || 8 - 43495253 494d4101 4a4b8808 4d433501 4f540001 f1250008 f1250009 f1250010: [Express, Armoured, PieceGoods, Non-Potable]<br>3 - 4a448807 4b4b0001 f1250007: [Express, PieceGoods]<br>2 - 41445201 47475154: [Express, PieceGoods, GasBulk]<br>1 - 55440100: [PieceGoods, GasBulk]" || 14 || 41445201 43495253 47475154 494d4101 4a448807 4a4b8808 4b4b0001 4d433501 4f540001 55440100 f1250007 f1250008 f1250009 f1250010
 |-
-| BPRE || [https://bananas.openttd.org/package/newgrf/47440101 Xmas Competition] || 2024-11-24 || Bad presents || 1 - 47440101: [PieceGoods]" || 1 || 47440101
+| BPRE || [https://bananas.openttd.org/package/newgrf/47440101 Xmas Competition] || 2024-11-24 || Bad presents || 2 - 47440101 53445801: [PieceGoods]" || 2 || 47440101 53445801
 |-
 | BRCK || [https://bananas.openttd.org/package/newgrf/4d656f96 ECS Construction Vector] || 2010-12-30 || Bricks || 1 - 4d656f96: [PieceGoods]" || 2 || 4d656f91 4d656f96
 |-
@@ -94,7 +94,7 @@
 |-
 | COKE || [https://bananas.openttd.org/package/newgrf/f1250007 FIRS Industries 3] || 2019-02-18 || Coke || 8 - 41445201 4a448807 4b4b0001 4d471001 4d471002 4e445903 55440100 f1250007: [OpenBulk]<br>8 - 43495253 494d4101 4a4b8808 4d433501 4f540001 f1250008 f1250009 f1250010: [OpenBulk, Non-Potable]" || 16 || 41445201 43495253 494d4101 4a448807 4a4b8808 4b4b0001 4d433501 4d471001 4d471002 4e445903 4f540001 55440100 f1250007 f1250008 f1250009 f1250010
 |-
-| COLA || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Cola || 3 - 47440101 54440901 OpenTTD: [LiquidBulk]" || 3 || 47440101 54440901 OpenTTD
+| COLA || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Cola || 4 - 47440101 53445801 54440901 OpenTTD: [LiquidBulk]" || 4 || 47440101 53445801 54440901 OpenTTD
 |-
 | COND || [https://bananas.openttd.org/package/newgrf/4f540001 FIRS Forked: Oil Town] || 2026-04-20 || Condensate || 1 - 4f540001: [PieceGoods, LiquidBulk, Non-Potable]" || 1 || 4f540001
 |-
@@ -176,13 +176,13 @@
 |-
 | GOOD || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Goods || 32 - 31ff0502 31ff0503 31ff0504 31ff0505 41445201 444410aa 47470104 47470105 47470160 47471080 47472017 47472030 47472031 47475154 47476001 4a448807 4b4b0001 4d471001 4d471002 4d634d69 4d656f91 4e445903 4e4d1113 4f472b33 54440901 54454d39 54543231 55440100 OpenTTD f1250005 f1250006 f1250007: [Express]<br>9 - 43495253 494d4101 4a4b8808 4d433501 4f540001 54540401 f1250008 f1250009 f1250010: [Express, PieceGoods, Flatbed, Non-Potable]<br>2 - 414b3031 454e3101: [Express, PieceGoods]<br>1 - 444410ab: [Express, PieceGoods, LiquidBulk]" || 44 || 31ff0502 31ff0503 31ff0504 31ff0505 41445201 414b3031 43495253 444410aa 444410ab 454e3101 47470104 47470105 47470160 47471080 47472017 47472030 47472031 47475154 47476001 494d4101 4a448807 4a4b8808 4b4b0001 4d433501 4d471001 4d471002 4d634d69 4d656f91 4e445903 4e4d1113 4f472b33 4f540001 54440901 54454d39 54540401 54543231 55440100 OpenTTD f1250005 f1250006 f1250007 f1250008 f1250009 f1250010
 |-
-| GPRE || [https://bananas.openttd.org/package/newgrf/47440101 Xmas Competition] || 2024-11-24 || Good presents || 1 - 47440101: [PieceGoods]" || 1 || 47440101
+| GPRE || [https://bananas.openttd.org/package/newgrf/47440101 Xmas Competition] || 2024-11-24 || Good presents || 2 - 47440101 53445801: [PieceGoods]" || 2 || 47440101 53445801
 |-
 | GRAI || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Grain || 27 - 31ff0502 31ff0503 31ff0504 31ff0505 454e3101 47470104 47470105 47470160 47471080 47472017 47472030 47472031 47476001 4a448807 4b4b0001 4d471001 4d471002 4e445903 4e4d1113 4f472b33 4f495431 54440901 54543231 55440100 f1250005 f1250006 f1250007: [OpenBulk]<br>9 - 43495253 494d4101 4a4b8808 4d433501 4f540001 54540401 f1250008 f1250009 f1250010: [PieceGoods, CoveredBulk, Potable]<br>5 - 444410aa 47475154 4d634d69 54454d39 56420303: [OpenBulk, CoveredBulk]<br>2 - 41445201 OpenTTD: [OpenBulk, Potable]<br>1 - 444410ab: [OpenBulk, PieceGoods, CoveredBulk, Potable]" || 44 || 31ff0502 31ff0503 31ff0504 31ff0505 41445201 43495253 444410aa 444410ab 454e3101 47470104 47470105 47470160 47471080 47472017 47472030 47472031 47475154 47476001 494d4101 4a448807 4a4b8808 4b4b0001 4d433501 4d471001 4d471002 4d634d69 4e445903 4e4d1113 4f472b33 4f495431 4f540001 54440901 54454d39 54540401 54543231 55440100 56420303 OpenTTD f1250005 f1250006 f1250007 f1250008 f1250009 f1250010
 |-
 | GRVL || [https://bananas.openttd.org/package/newgrf/f1250005 FIRS Industries 1] || 2015-09-30 || Stone || 25 - 31ff0502 31ff0503 31ff0504 31ff0505 41445201 44440603 47470104 47470105 47470160 47471080 47472017 47472030 47472031 47475154 47476001 4a448807 4b4b0001 4d471001 4d471002 4e445903 4e4d1113 56420303 f1250005 f1250006 f1250007: [OpenBulk]<br>9 - 43495253 444410ab 494d4101 4a4b8808 4d433501 4f540001 f1250008 f1250009 f1250010: [OpenBulk, Non-Potable]" || 35 || 31ff0502 31ff0503 31ff0504 31ff0505 41445201 43495253 44440603 444410ab 47470104 47470105 47470160 47471080 47472017 47472030 47472031 47475154 47476001 494d4101 4a448807 4a4b8808 4b4b0001 4d433501 4d471001 4d471002 4d656f91 4e445903 4e4d1113 4f540001 56420303 f1250005 f1250006 f1250007 f1250008 f1250009 f1250010
 |-
-| GTRD || [https://bananas.openttd.org/package/newgrf/47440101 Xmas Competition] || 2024-11-24 || Glittered turds || 1 - 47440101: [OpenBulk]" || 1 || 47440101
+| GTRD || [https://bananas.openttd.org/package/newgrf/47440101 Xmas Competition] || 2024-11-24 || Glittered turds || 2 - 47440101 53445801: [OpenBulk]" || 2 || 47440101 53445801
 |-
 | H2__ || [https://bananas.openttd.org/package/newgrf/4a4b8808 AXIS eXtreme Industry Set] || 2026-02-08 || Hydrogen || 2 - 494d4101 4a4b8808: [PieceGoods, GasBulk, Non-Potable]<br>1 - 55440100: [LiquidBulk, GasBulk]" || 3 || 494d4101 4a4b8808 55440100
 |-
@@ -338,7 +338,7 @@
 |-
 | PLNT || [https://bananas.openttd.org/package/newgrf/f1250009 FIRS Industries 5] || 2026-01-25 || Plant & Machinery || 5 - 43495253 4d433501 4f540001 f1250009 f1250010: [PieceGoods, Flatbed, Non-Potable]" || 5 || 43495253 4d433501 4f540001 f1250009 f1250010
 |-
-| PLST || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Plastic || 2 - 47440101 OpenTTD: [LiquidBulk]" || 3 || 47440101 4d656f91 OpenTTD
+| PLST || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Plastic || 3 - 47440101 53445801 OpenTTD: [LiquidBulk]" || 4 || 47440101 4d656f91 53445801 OpenTTD
 |-
 | POLI || [https://bananas.openttd.org/package/newgrf/50524f48 Prohibition] || 2024-02-11 || Police officers || 1 - 50524f48: [Passengers]" || 1 || 50524f48
 |-
@@ -472,17 +472,17 @@
 |-
 | TIN_ || [https://bananas.openttd.org/package/newgrf/43495253 CIRS Community Industry] || 2026-11-15 || Tin || 1 - 43495253: [PieceGoods, Flatbed, Non-Potable]" || 1 || 43495253
 |-
-| TOFF || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Toffee || 3 - 47440101 54440901 OpenTTD: [OpenBulk]" || 3 || 47440101 54440901 OpenTTD
+| TOFF || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Toffee || 4 - 47440101 53445801 54440901 OpenTTD: [OpenBulk]" || 4 || 47440101 53445801 54440901 OpenTTD
 |-
 | TOUR || [https://bananas.openttd.org/package/newgrf/4d656f91 ECS Town vector] || 2016-01-10 || Tourists || 1 - 4d656f91: [Passengers, Express]<br>1 - 54543230: [Passengers]" || 2 || 4d656f91 54543230
 |-
-| TOYS || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Toys || 3 - 47440101 54440901 OpenTTD: [PieceGoods]" || 3 || 47440101 54440901 OpenTTD
+| TOYS || [https://www.tt-wiki.net/wiki/Main_Page TTD] || 1995-11-01 || Toys || 4 - 47440101 53445801 54440901 OpenTTD: [PieceGoods]" || 4 || 47440101 53445801 54440901 OpenTTD
 |-
 | TRPS || [https://bananas.openttd.org/package/newgrf/4a500101 QuartermasterGRF] || 2026-06-14 || Troops || 2 - 4a500101 594b0101: [Passengers]" || 2 || 4a500101 594b0101
 |-
 | TRSH || [https://bananas.openttd.org/package/newgrf/54454d39 Temporal8 Real Industries 32bpp] || 2025-09-27 ||  Trash || 1 - 54454d39: [OpenBulk]" || 1 || 54454d39
 |-
-| TURD || [https://bananas.openttd.org/package/newgrf/47440101 Xmas Competition] || 2024-11-24 || Turds || 1 - 47440101: [OpenBulk]" || 1 || 47440101
+| TURD || [https://bananas.openttd.org/package/newgrf/47440101 Xmas Competition] || 2024-11-24 || Turds || 2 - 47440101 53445801: [OpenBulk]" || 2 || 47440101 53445801
 |-
 | TWOD || [https://bananas.openttd.org/package/newgrf/47475154 OTIS - One Tile Industry Set] || 2022-04-13 || Tropic Wood || 1 - 47475154: [PieceGoods]" || 1 || 47475154
 |-
