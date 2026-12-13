@@ -1072,6 +1072,8 @@
 |-
 | DRD6 || [https://bananas.openttd.org/package/newgrf/55464950 U&RaTT 2] || 2026-01-02 || Cement concrete road || 3 || 55464950 55464989 5f5f0204
 |-
+| DRTO || [https://bananas.openttd.org/package/newgrf/5457460a Timberwolf's UK Road Vehicles 3] || 2026-12-11 ||  || 1 || 5457460a
+|-
 | EGRV || [https://bananas.openttd.org/package/newgrf/47524301 (OLD) GRC 1, Pt. 1] || 2020-10-28 || Gravel Road with Overhead Wire Constructon || 2 || 44450601 47524301
 |-
 | ELA0 || [https://bananas.openttd.org/package/newgrf/47524305 (OLD) GRC 1, Pt. 5] || 2020-11-01 || Electrified Basic Asphalt Road Construction || 3 || 415a1001 47524305 59580100
