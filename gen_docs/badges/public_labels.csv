@@ -20,7 +20,7 @@
 ,"platform_colour","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-02-12,"Colour",2,"50530001 fb300c4b"
 ,"platform_crossing","Romanian stations",https://bananas.openttd.org/package/newgrf/61700101,2026-09-01,"Platform crossing",2,"61700101 fb300c4b"
 ,"platform_side","Romanian stations",https://bananas.openttd.org/package/newgrf/61700101,2026-09-01,"Platform side",2,"61700101 fb300c4b"
-,"platform_type","Romanian stations",https://bananas.openttd.org/package/newgrf/61700101,2026-09-01,"Platform type",2,"61700101 fb300c4b"
+,"platform_type","Romanian stations",https://bananas.openttd.org/package/newgrf/61700101,2026-09-01,"Platform type",3,"50530001 61700101 fb300c4b"
 ,"power",OpenTTD default badges,https://github.com/OpenTTD/OpenTTD/pull/13655,2025-02-27,"Propulsion",13,"38424253 43411223 4d4c3135 504d0101 504d0201 504e53ff 544d0201 544e0101 55464951 564e0101 564e2b57 57465907 fb300c4b"
 ,"railgauge","2cc Narrow Gauge in NML",https://bananas.openttd.org/package/newgrf/544e0101,2026-03-30,"Track Gauge",3,"544e0101 564e2b57 fb300c4b"
 ,"region",OpenTTD default badges,https://github.com/OpenTTD/OpenTTD/pull/13655,2025-02-27,"Region",3,"504e53ff 564e0101 fb300c4b"
@@ -606,11 +606,12 @@
 ,"ml1520_role/universal_freight","Mainline 1520",https://bananas.openttd.org/package/newgrf/4d4c3135,2026-11-26,"Universal/Freight",1,"4d4c3135"
 [operator],Label,Introduced by,Hyperlink,When,Comment,Occurrences,Using GRFIDs
 [platform_colour],Label,Introduced by,Hyperlink,When,Comment,Occurrences,Using GRFIDs
-,"platform_colour/gravel","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-02-12,"Brown Gravel",2,"50530001 fb300c4b"
+,"platform_colour/brown","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-12-14,"Brown",1,"50530001"
+,"platform_colour/gravel","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-02-12,"Brown Gravel",1,"fb300c4b"
 ,"platform_colour/grey","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-02-12,"Grey",2,"50530001 fb300c4b"
 ,"platform_colour/hred","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-02-12,"Red-Striped Grey",2,"50530001 fb300c4b"
 ,"platform_colour/red","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-02-12,"Red",2,"50530001 fb300c4b"
-,"platform_colour/tiled","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-02-12,"Tiled Grey",2,"50530001 fb300c4b"
+,"platform_colour/tiled","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-02-12,"Tiled Grey",1,"fb300c4b"
 ,"platform_colour/whitel","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-02-12,"White-Lined Grey",2,"50530001 fb300c4b"
 [platform_crossing],Label,Introduced by,Hyperlink,When,Comment,Occurrences,Using GRFIDs
 ,"platform_crossing/level","SUBS is an Ultimate Badge Set",https://bananas.openttd.org/package/newgrf/fb300c4b,2026-09-06,"Level",1,"fb300c4b"
@@ -624,8 +625,11 @@
 ,"platform_side/top","Romanian stations",https://bananas.openttd.org/package/newgrf/61700101,2026-09-01,"Top platform",2,"61700101 fb300c4b"
 [platform_type],Label,Introduced by,Hyperlink,When,Comment,Occurrences,Using GRFIDs
 ,"platform_type/concrete_slabs","Romanian stations",https://bananas.openttd.org/package/newgrf/61700101,2026-09-01,"Concrete slabs",2,"61700101 fb300c4b"
+,"platform_type/gravel","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-12-14,"Gravel",1,"50530001"
 ,"platform_type/high_asphalt","Romanian stations",https://bananas.openttd.org/package/newgrf/61700101,2026-09-01,"High asphalt",2,"61700101 fb300c4b"
 ,"platform_type/low_asphalt","Romanian stations",https://bananas.openttd.org/package/newgrf/61700101,2026-09-01,"Low asphalt",2,"61700101 fb300c4b"
+,"platform_type/paving_brick","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-12-14,"Paving Brick",1,"50530001"
+,"platform_type/tiled","Polish-Stations",https://bananas.openttd.org/package/newgrf/50530001,2026-12-14,"Tiled",1,"50530001"
 [power],Label,Introduced by,Hyperlink,When,Comment,Occurrences,Using GRFIDs
 ,"power/animal","Wolfie's Unified UK Trains",https://bananas.openttd.org/package/newgrf/57465907,2026-05-24,"Animal",2,"57465907 fb300c4b"
 ,"power/battery",OpenTTD default badges,https://github.com/OpenTTD/OpenTTD/pull/13655,2025-02-27,"Battery",7,"504e53ff 544d0201 544e0101 564e0101 564e2b57 57465907 fb300c4b"

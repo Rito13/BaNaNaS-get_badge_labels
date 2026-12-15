@@ -22,7 +22,7 @@
 | [platform_colour](#platform_colour) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Colour | [2](https://bananas.openttd.org/?message=GRFs:+50530001,+fb300c4b "50530001, fb300c4b") |
 | [platform_crossing](#platform_crossing) | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | Platform crossing | [2](https://bananas.openttd.org/?message=GRFs:+61700101,+fb300c4b "61700101, fb300c4b") |
 | [platform_side](#platform_side) | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | Platform side | [2](https://bananas.openttd.org/?message=GRFs:+61700101,+fb300c4b "61700101, fb300c4b") |
-| [platform_type](#platform_type) | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | Platform type | [2](https://bananas.openttd.org/?message=GRFs:+61700101,+fb300c4b "61700101, fb300c4b") |
+| [platform_type](#platform_type) | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | Platform type | [3](https://bananas.openttd.org/?message=GRFs:+50530001,+61700101,+fb300c4b "50530001, 61700101, fb300c4b") |
 | [power](#power) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Propulsion | [13](https://bananas.openttd.org/?message=GRFs:+38424253,+43411223,+4d4c3135,+504d0101,+504d0201,+504e53ff,+544d0201,+544e0101,+55464951,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 43411223, 4d4c3135, 504d0101, 504d0201, 504e53ff, 544d0201, 544e0101, 55464951, 564e0101, 564e2b57, 57465907, fb300c4b") |
 | [railgauge](#railgauge) | [2cc Narrow Gauge in NML](https://bananas.openttd.org/package/newgrf/544e0101) | 2026-03-30 | Track Gauge | [3](https://bananas.openttd.org/?message=GRFs:+544e0101,+564e2b57,+fb300c4b "544e0101, 564e2b57, fb300c4b") |
 | [region](#region) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Region | [3](https://bananas.openttd.org/?message=GRFs:+504e53ff,+564e0101,+fb300c4b "504e53ff, 564e0101, fb300c4b") |
@@ -665,11 +665,12 @@
 # platform_colour
 | Label | Introduced by | When | Comment | O. |
 | --- | --- | --- | --- | --- |
-| platform_colour/gravel | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Brown Gravel | [2](https://bananas.openttd.org/?message=GRFs:+50530001,+fb300c4b "50530001, fb300c4b") |
+| platform_colour/brown | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-12-14 | Brown | [1](https://bananas.openttd.org/?message=GRFs:+50530001 "50530001") |
+| platform_colour/gravel | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Brown Gravel | [1](https://bananas.openttd.org/?message=GRFs:+fb300c4b "fb300c4b") |
 | platform_colour/grey | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Grey | [2](https://bananas.openttd.org/?message=GRFs:+50530001,+fb300c4b "50530001, fb300c4b") |
 | platform_colour/hred | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Red-Striped Grey | [2](https://bananas.openttd.org/?message=GRFs:+50530001,+fb300c4b "50530001, fb300c4b") |
 | platform_colour/red | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Red | [2](https://bananas.openttd.org/?message=GRFs:+50530001,+fb300c4b "50530001, fb300c4b") |
-| platform_colour/tiled | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Tiled Grey | [2](https://bananas.openttd.org/?message=GRFs:+50530001,+fb300c4b "50530001, fb300c4b") |
+| platform_colour/tiled | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Tiled Grey | [1](https://bananas.openttd.org/?message=GRFs:+fb300c4b "fb300c4b") |
 | platform_colour/whitel | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | White-Lined Grey | [2](https://bananas.openttd.org/?message=GRFs:+50530001,+fb300c4b "50530001, fb300c4b") |
 
 # platform_crossing
@@ -692,8 +693,11 @@
 | Label | Introduced by | When | Comment | O. |
 | --- | --- | --- | --- | --- |
 | platform_type/concrete_slabs | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | Concrete slabs | [2](https://bananas.openttd.org/?message=GRFs:+61700101,+fb300c4b "61700101, fb300c4b") |
+| platform_type/gravel | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-12-14 | Gravel | [1](https://bananas.openttd.org/?message=GRFs:+50530001 "50530001") |
 | platform_type/high_asphalt | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | High asphalt | [2](https://bananas.openttd.org/?message=GRFs:+61700101,+fb300c4b "61700101, fb300c4b") |
 | platform_type/low_asphalt | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | Low asphalt | [2](https://bananas.openttd.org/?message=GRFs:+61700101,+fb300c4b "61700101, fb300c4b") |
+| platform_type/paving_brick | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-12-14 | Paving Brick | [1](https://bananas.openttd.org/?message=GRFs:+50530001 "50530001") |
+| platform_type/tiled | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-12-14 | Tiled | [1](https://bananas.openttd.org/?message=GRFs:+50530001 "50530001") |
 
 # power
 | Label | Introduced by | When | Comment | O. |
