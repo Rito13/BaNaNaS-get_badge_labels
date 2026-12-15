@@ -21312,6 +21312,14 @@ badges:
   - ''
   - 0
   - Colour
+  platform_colour/brown:
+  - 1347616769
+  - 2026
+  - 12
+  - 14
+  - ''
+  - 0
+  - Brown
   platform_colour/gravel:
   - 1347616769
   - 2026
@@ -21456,6 +21464,14 @@ badges:
   - ''
   - 0
   - Concrete slabs
+  platform_type/gravel:
+  - 1347616769
+  - 2026
+  - 12
+  - 14
+  - ''
+  - 0
+  - Gravel
   platform_type/high_asphalt:
   - 1634730241
   - 2026
@@ -21472,6 +21488,22 @@ badges:
   - ''
   - 0
   - Low asphalt
+  platform_type/paving_brick:
+  - 1347616769
+  - 2026
+  - 12
+  - 14
+  - ''
+  - 0
+  - Paving Brick
+  platform_type/tiled:
+  - 1347616769
+  - 2026
+  - 12
+  - 14
+  - ''
+  - 0
+  - Tiled
   polish_stations_benches:
   - 1347616769
   - 2025
