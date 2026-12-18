@@ -451,11 +451,11 @@
 | TCAS | [Maglev Track Set v2 reMOD](https://bananas.openttd.org/package/newgrf/524a451b) | 2024-01-09 | Transrapid Maglev | [3](https://bananas.openttd.org/?message=GRFs:+454e0202,+47385203,+524a451b "454e0202, 47385203, 524a451b") |
 | UBMR | [Monorail Infrastructure Conv Se](https://bananas.openttd.org/package/newgrf/444e0601) | 2013-01-28 | Urban Monorail Construction | [1](https://bananas.openttd.org/?message=GRFs:+444e0601 "444e0601") |
 | UFIL | [Recycled Tracktype Set](https://bananas.openttd.org/package/newgrf/47385203) | 2022-08-16 |  | [1](https://bananas.openttd.org/?message=GRFs:+47385203 "47385203") |
-| UNI1 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | CLEAN purr | [1](https://bananas.openttd.org/?message=GRFs:+56420202 "56420202") |
-| UNI2 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | YELLOW purr | [1](https://bananas.openttd.org/?message=GRFs:+56420202 "56420202") |
-| UNI3 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | RED purr | [1](https://bananas.openttd.org/?message=GRFs:+56420202 "56420202") |
-| UNI4 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | BLUE purr | [1](https://bananas.openttd.org/?message=GRFs:+56420202 "56420202") |
-| UNI5 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | GREEN purr | [1](https://bananas.openttd.org/?message=GRFs:+56420202 "56420202") |
+| UNI1 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | CLEAN purr | [2](https://bananas.openttd.org/?message=GRFs:+414d6302,+56420202 "414d6302, 56420202") |
+| UNI2 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | YELLOW purr | [2](https://bananas.openttd.org/?message=GRFs:+414d6302,+56420202 "414d6302, 56420202") |
+| UNI3 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | RED purr | [2](https://bananas.openttd.org/?message=GRFs:+414d6302,+56420202 "414d6302, 56420202") |
+| UNI4 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | BLUE purr | [2](https://bananas.openttd.org/?message=GRFs:+414d6302,+56420202 "414d6302, 56420202") |
+| UNI5 | [PURR Universal Rainbow Rails](https://bananas.openttd.org/package/newgrf/56420202) | 2021-06-11 | GREEN purr | [2](https://bananas.openttd.org/?message=GRFs:+414d6302,+56420202 "414d6302, 56420202") |
 | VACT | [Recycled Tracktype Set](https://bananas.openttd.org/package/newgrf/47385203) | 2022-08-16 |  | [1](https://bananas.openttd.org/?message=GRFs:+47385203 "47385203") |
 | VOLE | [(OLD) Recycled Tracktype Set v1](https://bananas.openttd.org/package/newgrf/52545303) | 2020-02-27 | Volos triple gauge electrified | [1](https://bananas.openttd.org/?message=GRFs:+52545303 "52545303") |
 | VOLO | [(OLD) Recycled Tracktype Set v1](https://bananas.openttd.org/package/newgrf/52545303) | 2020-02-27 | Volos triple gauge | [1](https://bananas.openttd.org/?message=GRFs:+52545303 "52545303") |
@@ -722,8 +722,8 @@
 | UER5 | [U&RaTT](https://bananas.openttd.org/package/newgrf/55464989) | 2024-02-08 | White pavement | [2](https://bananas.openttd.org/?message=GRFs:+55464989,+5f5f0204 "55464989, 5f5f0204") |
 | URD0 | [U&RaTT 2](https://bananas.openttd.org/package/newgrf/55464950) | 2026-01-02 | Residential road | [3](https://bananas.openttd.org/?message=GRFs:+55464950,+55464989,+5f5f0204 "55464950, 55464989, 5f5f0204") |
 | URD1 | [U&RaTT 2](https://bananas.openttd.org/package/newgrf/55464950) | 2026-01-02 | Urban road | [4](https://bananas.openttd.org/?message=GRFs:+55464950,+55464988,+55464989,+5f5f0204 "55464950, 55464988, 55464989, 5f5f0204") |
-| URD2 | [U&RaTT](https://bananas.openttd.org/package/newgrf/55464989) | 2024-02-08 | Green road | [3](https://bananas.openttd.org/?message=GRFs:+45420802,+55464989,+5f5f0204 "45420802, 55464989, 5f5f0204") |
-| URD3 | [U&RaTT](https://bananas.openttd.org/package/newgrf/55464989) | 2024-02-08 | Red road | [3](https://bananas.openttd.org/?message=GRFs:+45420802,+55464989,+5f5f0204 "45420802, 55464989, 5f5f0204") |
+| URD2 | [U&RaTT](https://bananas.openttd.org/package/newgrf/55464989) | 2024-02-08 | Green road | [4](https://bananas.openttd.org/?message=GRFs:+45420802,+45420803,+55464989,+5f5f0204 "45420802, 45420803, 55464989, 5f5f0204") |
+| URD3 | [U&RaTT](https://bananas.openttd.org/package/newgrf/55464989) | 2024-02-08 | Red road | [4](https://bananas.openttd.org/?message=GRFs:+45420802,+45420803,+55464989,+5f5f0204 "45420802, 45420803, 55464989, 5f5f0204") |
 | URD4 | [U&RaTT](https://bananas.openttd.org/package/newgrf/55464989) | 2024-02-08 | Gray pavement | [2](https://bananas.openttd.org/?message=GRFs:+55464989,+5f5f0204 "55464989, 5f5f0204") |
 | URD5 | [U&RaTT](https://bananas.openttd.org/package/newgrf/55464989) | 2024-02-08 | White pavement | [2](https://bananas.openttd.org/?message=GRFs:+55464989,+5f5f0204 "55464989, 5f5f0204") |
 | URD6 | [U&RaTT](https://bananas.openttd.org/package/newgrf/55464989) | 2024-02-08 | Pedestrian zone | [2](https://bananas.openttd.org/?message=GRFs:+55464989,+5f5f0204 "55464989, 5f5f0204") |
