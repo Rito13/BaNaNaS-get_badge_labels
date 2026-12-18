@@ -1,0 +1,10 @@
+badges: []
+cargos: {}
+rail_types:
+- UNI1
+- UNI2
+- UNI3
+- UNI4
+- UNI5
+road_types: []
+tram_types: []

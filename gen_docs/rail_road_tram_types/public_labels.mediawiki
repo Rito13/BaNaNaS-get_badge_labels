@@ -902,15 +902,15 @@
 |-
 | UFIL || [https://bananas.openttd.org/package/newgrf/47385203 Recycled Tracktype Set] || 2022-08-16 ||  || 1 || 47385203
 |-
-| UNI1 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || CLEAN purr || 1 || 56420202
+| UNI1 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || CLEAN purr || 2 || 414d6302 56420202
 |-
-| UNI2 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || YELLOW purr || 1 || 56420202
+| UNI2 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || YELLOW purr || 2 || 414d6302 56420202
 |-
-| UNI3 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || RED purr || 1 || 56420202
+| UNI3 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || RED purr || 2 || 414d6302 56420202
 |-
-| UNI4 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || BLUE purr || 1 || 56420202
+| UNI4 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || BLUE purr || 2 || 414d6302 56420202
 |-
-| UNI5 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || GREEN purr || 1 || 56420202
+| UNI5 || [https://bananas.openttd.org/package/newgrf/56420202 PURR Universal Rainbow Rails] || 2021-06-11 || GREEN purr || 2 || 414d6302 56420202
 |-
 | VACT || [https://bananas.openttd.org/package/newgrf/47385203 Recycled Tracktype Set] || 2022-08-16 ||  || 1 || 47385203
 |-
@@ -1442,9 +1442,9 @@
 |-
 | URD1 || [https://bananas.openttd.org/package/newgrf/55464950 U&RaTT 2] || 2026-01-02 || Urban road || 4 || 55464950 55464988 55464989 5f5f0204
 |-
-| URD2 || [https://bananas.openttd.org/package/newgrf/55464989 U&RaTT] || 2024-02-08 || Green road || 3 || 45420802 55464989 5f5f0204
+| URD2 || [https://bananas.openttd.org/package/newgrf/55464989 U&RaTT] || 2024-02-08 || Green road || 4 || 45420802 45420803 55464989 5f5f0204
 |-
-| URD3 || [https://bananas.openttd.org/package/newgrf/55464989 U&RaTT] || 2024-02-08 || Red road || 3 || 45420802 55464989 5f5f0204
+| URD3 || [https://bananas.openttd.org/package/newgrf/55464989 U&RaTT] || 2024-02-08 || Red road || 4 || 45420802 45420803 55464989 5f5f0204
 |-
 | URD4 || [https://bananas.openttd.org/package/newgrf/55464989 U&RaTT] || 2024-02-08 || Gray pavement || 2 || 55464989 5f5f0204
 |-
