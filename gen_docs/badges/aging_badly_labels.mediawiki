@@ -47,7 +47,7 @@
 |-
 | polish_stations_platform_colour || [https://bananas.openttd.org/package/newgrf/50530001 Polish-Stations] || 2025-12-13 ||  || 0 ||
 |-
-| power || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Propulsion || 13 || 38424253 43411223 4d4c3135 504d0101 504d0201 504e53ff 544d0201 544e0101 55464951 564e0101 564e2b57 57465907 fb300c4b
+| power || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Propulsion || 14 || 38424253 43411223 4d4c3135 4d530222 504d0101 504d0201 504e53ff 544d0201 544e0101 55464951 564e0101 564e2b57 57465907 fb300c4b
 |-
 | power_source || [https://bananas.openttd.org/package/newgrf/43411223 Iron Horse 4 (Trains)] || 2026-01-04 || Power Source || 0 ||
 |}
