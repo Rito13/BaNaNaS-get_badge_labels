@@ -23,7 +23,7 @@
 | [polish_stations_benches](#polish_stations_benches) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2025-12-13 |  | $\textcolor{red}{\textsf{0}}$ |
 | [polish_stations_lanterns](#polish_stations_lanterns) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2025-12-13 |  | $\textcolor{red}{\textsf{0}}$ |
 | [polish_stations_platform_colour](#polish_stations_platform_colour) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2025-12-13 |  | $\textcolor{red}{\textsf{0}}$ |
-| [power](#power) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Propulsion | [13](https://bananas.openttd.org/?message=GRFs:+38424253,+43411223,+4d4c3135,+504d0101,+504d0201,+504e53ff,+544d0201,+544e0101,+55464951,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 43411223, 4d4c3135, 504d0101, 504d0201, 504e53ff, 544d0201, 544e0101, 55464951, 564e0101, 564e2b57, 57465907, fb300c4b") |
+| [power](#power) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Propulsion | [14](https://bananas.openttd.org/?message=GRFs:+38424253,+43411223,+4d4c3135,+4d530222,+504d0101,+504d0201,+504e53ff,+544d0201,+544e0101,+55464951,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 43411223, 4d4c3135, 4d530222, 504d0101, 504d0201, 504e53ff, 544d0201, 544e0101, 55464951, 564e0101, 564e2b57, 57465907, fb300c4b") |
 | [power_source](#power_source) | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-01-04 | Power Source | $\textcolor{red}{\textsf{0}}$ |
 
 # _ih_distributed_power

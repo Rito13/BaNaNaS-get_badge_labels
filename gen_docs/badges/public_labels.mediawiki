@@ -17,6 +17,8 @@
 |-
 | company || [https://bananas.openttd.org/package/newgrf/595aaa01 JP+ Private Companies] || 2026-09-27 || Company || 2 || 595aaa01 fb300c4b
 |-
+| era || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Era  || 1 || 4d530222
+|-
 | fence || [https://bananas.openttd.org/package/newgrf/50530001 Polish-Stations] || 2026-06-12 || Fence || 3 || 50530001 61700101 fb300c4b
 |-
 | flag || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Country/Region || 7 || 38424253 504d0101 504d0201 504e53ff 544d0201 57465907 fb300c4b
@@ -37,7 +39,7 @@
 |-
 | ml1520_role || [https://bananas.openttd.org/package/newgrf/4d4c3135 Mainline 1520] || 2026-11-26 || Role || 1 || 4d4c3135
 |-
-| operator || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Operator || 2 || 504e53ff fb300c4b
+| operator || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Operator || 3 || 4d530222 504e53ff fb300c4b
 |-
 | platform_colour || [https://bananas.openttd.org/package/newgrf/50530001 Polish-Stations] || 2026-02-12 || Colour || 2 || 50530001 fb300c4b
 |-
@@ -47,7 +49,7 @@
 |-
 | platform_type || [https://bananas.openttd.org/package/newgrf/61700101 Romanian stations] || 2026-09-01 || Platform type || 3 || 50530001 61700101 fb300c4b
 |-
-| power || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Propulsion || 13 || 38424253 43411223 4d4c3135 504d0101 504d0201 504e53ff 544d0201 544e0101 55464951 564e0101 564e2b57 57465907 fb300c4b
+| power || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Propulsion || 14 || 38424253 43411223 4d4c3135 4d530222 504d0101 504d0201 504e53ff 544d0201 544e0101 55464951 564e0101 564e2b57 57465907 fb300c4b
 |-
 | railgauge || [https://bananas.openttd.org/package/newgrf/544e0101 2cc Narrow Gauge in NML] || 2026-03-30 || Track Gauge || 3 || 544e0101 564e2b57 fb300c4b
 |-
@@ -55,7 +57,7 @@
 |-
 | roadtype_flag_no_houses || [https://bananas.openttd.org/package/newgrf/55464950 U&RaTT 2] || 2026-01-02 || no houses || 2 || 55464950 fb300c4b
 |-
-| role || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Role || 8 || 43411223 504d0101 504d0201 504e53ff 544d0201 564e0101 57465907 fb300c4b
+| role || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Role || 9 || 43411223 4d530222 504d0101 504d0201 504e53ff 544d0201 564e0101 57465907 fb300c4b
 |-
 | roof || [https://bananas.openttd.org/package/newgrf/50530001 Polish-Stations] || 2026-02-14 || Roof || 3 || 50530001 61700101 fb300c4b
 |-
@@ -420,6 +422,24 @@
 | company/twr || [https://bananas.openttd.org/package/newgrf/595aaa01 JP+ Private Companies] || 2026-09-27 || Tokyo Waterfront Area Rapid Transit || 2 || 595aaa01 fb300c4b
 |-
 | company/yokohama_subway || [https://bananas.openttd.org/package/newgrf/595aaa01 JP+ Private Companies] || 2026-09-27 || Yokohama City Transportation Bureau || 2 || 595aaa01 fb300c4b
+|}
+
+=== era ===
+
+{| class="wikitable sortable"
+! Label !! Introduced by !! When !! Comment !! Occurrences !! Using GRFIDs
+|-
+| era/I || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || I || 1 || 4d530222
+|-
+| era/II || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || II || 1 || 4d530222
+|-
+| era/III || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || III || 1 || 4d530222
+|-
+| era/IV || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || IV || 1 || 4d530222
+|-
+| era/V || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || V || 1 || 4d530222
+|-
+| era/VI || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || VI || 1 || 4d530222
 |}
 
 === fence ===
@@ -1288,6 +1308,10 @@
 
 {| class="wikitable sortable"
 ! Label !! Introduced by !! When !! Comment !! Occurrences !! Using GRFIDs
+|-
+| operator/mav || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || MÁV || 1 || 4d530222
+|-
+| operator/rch || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Rail Cargo Hungaria || 1 || 4d530222
 |}
 
 === platform_colour ===
@@ -1367,7 +1391,7 @@
 |-
 | power/battery_hybrid || [https://bananas.openttd.org/package/newgrf/43411223 Iron Horse 4 (Trains)] || 2026-03-23 || Battery Hybrid || 1 || fb300c4b
 |-
-| power/diesel || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Diesel || 10 || 38424253 4d4c3135 504d0101 504e53ff 544d0201 544e0101 564e0101 564e2b57 57465907 fb300c4b
+| power/diesel || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Diesel || 11 || 38424253 4d4c3135 4d530222 504d0101 504e53ff 544d0201 544e0101 564e0101 564e2b57 57465907 fb300c4b
 |-
 | power/diesel/diesel-electric || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Diesel (Diesel-electric) || 2 || 504e53ff fb300c4b
 |-
@@ -1375,7 +1399,7 @@
 |-
 | power/dual || [https://bananas.openttd.org/package/newgrf/544e0101 2cc Narrow Gauge in NML] || 2026-05-05 || Dual-mode || 5 || 38424253 544e0101 564e0101 564e2b57 fb300c4b
 |-
-| power/electric || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Electric || 8 || 38424253 4d4c3135 504e53ff 544e0101 564e0101 564e2b57 57465907 fb300c4b
+| power/electric || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Electric || 9 || 38424253 4d4c3135 4d530222 504e53ff 544e0101 564e0101 564e2b57 57465907 fb300c4b
 |-
 | power/electric/ac || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Electric (AC) || 6 || 38424253 504e53ff 544e0101 564e0101 564e2b57 fb300c4b
 |-
@@ -1419,7 +1443,7 @@
 |-
 | power/petrol || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-05-24 || Petrol || 2 || 57465907 fb300c4b
 |-
-| power/steam || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Steam || 10 || 38424253 4d4c3135 504d0101 504e53ff 544d0201 544e0101 564e0101 564e2b57 57465907 fb300c4b
+| power/steam || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Steam || 11 || 38424253 4d4c3135 4d530222 504d0101 504e53ff 544d0201 544e0101 564e0101 564e2b57 57465907 fb300c4b
 |-
 | power/third_rail || [https://bananas.openttd.org/package/newgrf/55464951 U&ReRMM 3] || 2026-01-02 || third rail || 3 || 544d0201 55464951 fb300c4b
 |-
@@ -1581,6 +1605,26 @@
 |-
 | role/freight || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Freight || 7 || 43411223 504d0101 504e53ff 544d0201 564e0101 57465907 fb300c4b
 |-
+| role/freight_bulk || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Bulk Car || 1 || 4d530222
+|-
+| role/freight_cereals || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Cereals || 1 || 4d530222
+|-
+| role/freight_coil || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Coil || 1 || 4d530222
+|-
+| role/freight_covered || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Covered Bulk  || 1 || 4d530222
+|-
+| role/freight_gas || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Gas Car || 1 || 4d530222
+|-
+| role/freight_goods || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Goods || 1 || 4d530222
+|-
+| role/freight_liquid || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Liquid || 1 || 4d530222
+|-
+| role/freight_lvst || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Livestock || 1 || 4d530222
+|-
+| role/freight_powder || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Powderized || 1 || 4d530222
+|-
+| role/freight_refrigidable || [https://bananas.openttd.org/package/newgrf/4d530222 Hungarian MAV-SET 2] || 2026-12-21 || Freight/Refrigidable || 1 || 4d530222
+|-
 | role/gronk || [https://bananas.openttd.org/package/newgrf/43411223 Iron Horse 4 (Trains)] || 2026-01-04 || Gronk! || 2 || 43411223 fb300c4b
 |-
 | role/heavy_freight || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Heavy freight || 5 || 504e53ff 544d0201 564e0101 57465907 fb300c4b
@@ -1597,7 +1641,7 @@
 |-
 | role/lolz || [https://bananas.openttd.org/package/newgrf/43411223 Iron Horse 4 (Trains)] || 2026-01-04 || Lolz || 2 || 43411223 fb300c4b
 |-
-| role/mail || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Mail || 5 || 504d0101 504e53ff 544d0201 57465907 fb300c4b
+| role/mail || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Mail || 6 || 4d530222 504d0101 504e53ff 544d0201 57465907 fb300c4b
 |-
 | role/metro || [https://bananas.openttd.org/package/newgrf/43411223 Iron Horse 4 (Trains)] || 2026-01-04 || Very High Capacity Urban || 4 || 43411223 544d0201 564e0101 fb300c4b
 |-
@@ -1609,7 +1653,7 @@
 |-
 | role/mixed_traffic || [https://bananas.openttd.org/package/newgrf/504d0101 PNR-Trains] || 2026-10-04 || Mixed Traffic  || 2 || 504d0101 fb300c4b
 |-
-| role/passenger || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Passenger || 5 || 504e53ff 50530001 544d0201 57465907 fb300c4b
+| role/passenger || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Passenger || 6 || 4d530222 504e53ff 50530001 544d0201 57465907 fb300c4b
 |-
 | role/powered_unpowered_sundry || [https://bananas.openttd.org/package/newgrf/564e0101 2cc Trains In NML (Revival)] || 2026-08-22 || Powered/Unpowered Sundry || 2 || 564e0101 fb300c4b
 |-

@@ -7535,6 +7535,62 @@ badges:
   - ''
   - 0
   - Yokohama City Transportation Bureau
+  era:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - 'Era '
+  era/I:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - I
+  era/II:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - II
+  era/III:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - III
+  era/IV:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - IV
+  era/V:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - V
+  era/VI:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - VI
   fence:
   - 1347616769
   - 2026
@@ -21304,6 +21360,22 @@ badges:
   - ''
   - 0
   - Operator
+  operator/mav:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - "M\xC1V"
+  operator/rch:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Rail Cargo Hungaria
   platform_colour:
   - 1347616769
   - 2026
@@ -22560,6 +22632,86 @@ badges:
   - ''
   - 0
   - Freight
+  role/freight_bulk:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Freight/Bulk Car
+  role/freight_cereals:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Freight/Cereals
+  role/freight_coil:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Freight/Coil
+  role/freight_covered:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - 'Freight/Covered Bulk '
+  role/freight_gas:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Freight/Gas Car
+  role/freight_goods:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Freight/Goods
+  role/freight_liquid:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Freight/Liquid
+  role/freight_lvst:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Freight/Livestock
+  role/freight_powder:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Freight/Powderized
+  role/freight_refrigidable:
+  - 1297285666
+  - 2026
+  - 12
+  - 21
+  - ''
+  - 0
+  - Freight/Refrigidable
   role/gronk:
   - 1128337955
   - 2026

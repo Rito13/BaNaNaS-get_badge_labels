@@ -8,6 +8,7 @@
 | [benches](#benches) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Benches | [3](https://bananas.openttd.org/?message=GRFs:+50530001,+61700101,+fb300c4b "50530001, 61700101, fb300c4b") |
 | [builder](#builder) | [2cc Narrow Gauge in NML](https://bananas.openttd.org/package/newgrf/544e0101) | 2026-08-03 | Builder | [3](https://bananas.openttd.org/?message=GRFs:+544e0101,+564e2b57,+fb300c4b "544e0101, 564e2b57, fb300c4b") |
 | [company](#company) | [JP+ Private Companies](https://bananas.openttd.org/package/newgrf/595aaa01) | 2026-09-27 | Company | [2](https://bananas.openttd.org/?message=GRFs:+595aaa01,+fb300c4b "595aaa01, fb300c4b") |
+| [era](#era) | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Era  | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
 | [fence](#fence) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-06-12 | Fence | [3](https://bananas.openttd.org/?message=GRFs:+50530001,+61700101,+fb300c4b "50530001, 61700101, fb300c4b") |
 | [flag](#flag) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Country/Region | [7](https://bananas.openttd.org/?message=GRFs:+38424253,+504d0101,+504d0201,+504e53ff,+544d0201,+57465907,+fb300c4b "38424253, 504d0101, 504d0201, 504e53ff, 544d0201, 57465907, fb300c4b") |
 | [ih_behaviour](#ih_behaviour) | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-01-04 | Behaviour | [2](https://bananas.openttd.org/?message=GRFs:+43411223,+fb300c4b "43411223, fb300c4b") |
@@ -18,16 +19,16 @@
 | [livery](#livery) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Livery | [3](https://bananas.openttd.org/?message=GRFs:+43411223,+504e53ff,+fb300c4b "43411223, 504e53ff, fb300c4b") |
 | [ml1520_gen](#ml1520_gen) | [Mainline 1520](https://bananas.openttd.org/package/newgrf/4d4c3135) | 2026-11-26 | Generation | [1](https://bananas.openttd.org/?message=GRFs:+4d4c3135 "4d4c3135") |
 | [ml1520_role](#ml1520_role) | [Mainline 1520](https://bananas.openttd.org/package/newgrf/4d4c3135) | 2026-11-26 | Role | [1](https://bananas.openttd.org/?message=GRFs:+4d4c3135 "4d4c3135") |
-| [operator](#operator) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Operator | [2](https://bananas.openttd.org/?message=GRFs:+504e53ff,+fb300c4b "504e53ff, fb300c4b") |
+| [operator](#operator) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Operator | [3](https://bananas.openttd.org/?message=GRFs:+4d530222,+504e53ff,+fb300c4b "4d530222, 504e53ff, fb300c4b") |
 | [platform_colour](#platform_colour) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-12 | Colour | [2](https://bananas.openttd.org/?message=GRFs:+50530001,+fb300c4b "50530001, fb300c4b") |
 | [platform_crossing](#platform_crossing) | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | Platform crossing | [2](https://bananas.openttd.org/?message=GRFs:+61700101,+fb300c4b "61700101, fb300c4b") |
 | [platform_side](#platform_side) | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | Platform side | [2](https://bananas.openttd.org/?message=GRFs:+61700101,+fb300c4b "61700101, fb300c4b") |
 | [platform_type](#platform_type) | [Romanian stations](https://bananas.openttd.org/package/newgrf/61700101) | 2026-09-01 | Platform type | [3](https://bananas.openttd.org/?message=GRFs:+50530001,+61700101,+fb300c4b "50530001, 61700101, fb300c4b") |
-| [power](#power) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Propulsion | [13](https://bananas.openttd.org/?message=GRFs:+38424253,+43411223,+4d4c3135,+504d0101,+504d0201,+504e53ff,+544d0201,+544e0101,+55464951,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 43411223, 4d4c3135, 504d0101, 504d0201, 504e53ff, 544d0201, 544e0101, 55464951, 564e0101, 564e2b57, 57465907, fb300c4b") |
+| [power](#power) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Propulsion | [14](https://bananas.openttd.org/?message=GRFs:+38424253,+43411223,+4d4c3135,+4d530222,+504d0101,+504d0201,+504e53ff,+544d0201,+544e0101,+55464951,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 43411223, 4d4c3135, 4d530222, 504d0101, 504d0201, 504e53ff, 544d0201, 544e0101, 55464951, 564e0101, 564e2b57, 57465907, fb300c4b") |
 | [railgauge](#railgauge) | [2cc Narrow Gauge in NML](https://bananas.openttd.org/package/newgrf/544e0101) | 2026-03-30 | Track Gauge | [3](https://bananas.openttd.org/?message=GRFs:+544e0101,+564e2b57,+fb300c4b "544e0101, 564e2b57, fb300c4b") |
 | [region](#region) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Region | [3](https://bananas.openttd.org/?message=GRFs:+504e53ff,+564e0101,+fb300c4b "504e53ff, 564e0101, fb300c4b") |
 | [roadtype_flag_no_houses](#roadtype_flag_no_houses) | [U&RaTT 2](https://bananas.openttd.org/package/newgrf/55464950) | 2026-01-02 | no houses | [2](https://bananas.openttd.org/?message=GRFs:+55464950,+fb300c4b "55464950, fb300c4b") |
-| [role](#role) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Role | [8](https://bananas.openttd.org/?message=GRFs:+43411223,+504d0101,+504d0201,+504e53ff,+544d0201,+564e0101,+57465907,+fb300c4b "43411223, 504d0101, 504d0201, 504e53ff, 544d0201, 564e0101, 57465907, fb300c4b") |
+| [role](#role) | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Role | [9](https://bananas.openttd.org/?message=GRFs:+43411223,+4d530222,+504d0101,+504d0201,+504e53ff,+544d0201,+564e0101,+57465907,+fb300c4b "43411223, 4d530222, 504d0101, 504d0201, 504e53ff, 544d0201, 564e0101, 57465907, fb300c4b") |
 | [roof](#roof) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-14 | Roof | [3](https://bananas.openttd.org/?message=GRFs:+50530001,+61700101,+fb300c4b "50530001, 61700101, fb300c4b") |
 | [screen](#screen) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-14 | Screen | [3](https://bananas.openttd.org/?message=GRFs:+50530001,+61700101,+fb300c4b "50530001, 61700101, fb300c4b") |
 | [shelter](#shelter) | [Polish-Stations](https://bananas.openttd.org/package/newgrf/50530001) | 2026-02-14 | Shelter | [2](https://bananas.openttd.org/?message=GRFs:+50530001,+fb300c4b "50530001, fb300c4b") |
@@ -216,6 +217,16 @@
 | company/tsukuba | [JP+ Private Companies](https://bananas.openttd.org/package/newgrf/595aaa01) | 2026-09-27 | Tsukuba Express | [2](https://bananas.openttd.org/?message=GRFs:+595aaa01,+fb300c4b "595aaa01, fb300c4b") |
 | company/twr | [JP+ Private Companies](https://bananas.openttd.org/package/newgrf/595aaa01) | 2026-09-27 | Tokyo Waterfront Area Rapid Transit | [2](https://bananas.openttd.org/?message=GRFs:+595aaa01,+fb300c4b "595aaa01, fb300c4b") |
 | company/yokohama_subway | [JP+ Private Companies](https://bananas.openttd.org/package/newgrf/595aaa01) | 2026-09-27 | Yokohama City Transportation Bureau | [2](https://bananas.openttd.org/?message=GRFs:+595aaa01,+fb300c4b "595aaa01, fb300c4b") |
+
+# era
+| Label | Introduced by | When | Comment | O. |
+| --- | --- | --- | --- | --- |
+| era/I | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | I | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| era/II | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | II | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| era/III | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | III | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| era/IV | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | IV | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| era/V | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | V | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| era/VI | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | VI | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
 
 # fence
 | Label | Introduced by | When | Comment | O. |
@@ -661,6 +672,8 @@
 # operator
 | Label | Introduced by | When | Comment | O. |
 | --- | --- | --- | --- | --- |
+| operator/mav | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | MÁV | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| operator/rch | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Rail Cargo Hungaria | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
 
 # platform_colour
 | Label | Introduced by | When | Comment | O. |
@@ -705,11 +718,11 @@
 | power/animal | [Wolfie's Unified UK Trains](https://bananas.openttd.org/package/newgrf/57465907) | 2026-05-24 | Animal | [2](https://bananas.openttd.org/?message=GRFs:+57465907,+fb300c4b "57465907, fb300c4b") |
 | power/battery | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Battery | [7](https://bananas.openttd.org/?message=GRFs:+504e53ff,+544d0201,+544e0101,+564e0101,+564e2b57,+57465907,+fb300c4b "504e53ff, 544d0201, 544e0101, 564e0101, 564e2b57, 57465907, fb300c4b") |
 | power/battery_hybrid | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-03-23 | Battery Hybrid | [1](https://bananas.openttd.org/?message=GRFs:+fb300c4b "fb300c4b") |
-| power/diesel | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Diesel | [10](https://bananas.openttd.org/?message=GRFs:+38424253,+4d4c3135,+504d0101,+504e53ff,+544d0201,+544e0101,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 4d4c3135, 504d0101, 504e53ff, 544d0201, 544e0101, 564e0101, 564e2b57, 57465907, fb300c4b") |
+| power/diesel | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Diesel | [11](https://bananas.openttd.org/?message=GRFs:+38424253,+4d4c3135,+4d530222,+504d0101,+504e53ff,+544d0201,+544e0101,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 4d4c3135, 4d530222, 504d0101, 504e53ff, 544d0201, 544e0101, 564e0101, 564e2b57, 57465907, fb300c4b") |
 | power/diesel/diesel-electric | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Diesel (Diesel-electric) | [2](https://bananas.openttd.org/?message=GRFs:+504e53ff,+fb300c4b "504e53ff, fb300c4b") |
 | power/diesel/diesel-hydraulic | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Diesel (Diesel-hydraulic) | [2](https://bananas.openttd.org/?message=GRFs:+504e53ff,+fb300c4b "504e53ff, fb300c4b") |
 | power/dual | [2cc Narrow Gauge in NML](https://bananas.openttd.org/package/newgrf/544e0101) | 2026-05-05 | Dual-mode | [5](https://bananas.openttd.org/?message=GRFs:+38424253,+544e0101,+564e0101,+564e2b57,+fb300c4b "38424253, 544e0101, 564e0101, 564e2b57, fb300c4b") |
-| power/electric | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Electric | [8](https://bananas.openttd.org/?message=GRFs:+38424253,+4d4c3135,+504e53ff,+544e0101,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 4d4c3135, 504e53ff, 544e0101, 564e0101, 564e2b57, 57465907, fb300c4b") |
+| power/electric | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Electric | [9](https://bananas.openttd.org/?message=GRFs:+38424253,+4d4c3135,+4d530222,+504e53ff,+544e0101,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 4d4c3135, 4d530222, 504e53ff, 544e0101, 564e0101, 564e2b57, 57465907, fb300c4b") |
 | power/electric/ac | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Electric (AC) | [6](https://bananas.openttd.org/?message=GRFs:+38424253,+504e53ff,+544e0101,+564e0101,+564e2b57,+fb300c4b "38424253, 504e53ff, 544e0101, 564e0101, 564e2b57, fb300c4b") |
 | power/electric/ac/15kv | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Electric (AC 15kV) | [2](https://bananas.openttd.org/?message=GRFs:+504e53ff,+fb300c4b "504e53ff, fb300c4b") |
 | power/electric/ac/25kv | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Electric (AC 25kV) | [2](https://bananas.openttd.org/?message=GRFs:+504e53ff,+fb300c4b "504e53ff, fb300c4b") |
@@ -731,7 +744,7 @@
 | power/metro | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-03-23 | Metro | [2](https://bananas.openttd.org/?message=GRFs:+564e0101,+fb300c4b "564e0101, fb300c4b") |
 | power/ohle | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-03-23 | Electric | [1](https://bananas.openttd.org/?message=GRFs:+fb300c4b "fb300c4b") |
 | power/petrol | [Wolfie's Unified UK Trains](https://bananas.openttd.org/package/newgrf/57465907) | 2026-05-24 | Petrol | [2](https://bananas.openttd.org/?message=GRFs:+57465907,+fb300c4b "57465907, fb300c4b") |
-| power/steam | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Steam | [10](https://bananas.openttd.org/?message=GRFs:+38424253,+4d4c3135,+504d0101,+504e53ff,+544d0201,+544e0101,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 4d4c3135, 504d0101, 504e53ff, 544d0201, 544e0101, 564e0101, 564e2b57, 57465907, fb300c4b") |
+| power/steam | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Steam | [11](https://bananas.openttd.org/?message=GRFs:+38424253,+4d4c3135,+4d530222,+504d0101,+504e53ff,+544d0201,+544e0101,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 4d4c3135, 4d530222, 504d0101, 504e53ff, 544d0201, 544e0101, 564e0101, 564e2b57, 57465907, fb300c4b") |
 | power/third_rail | [U&ReRMM 3](https://bananas.openttd.org/package/newgrf/55464951) | 2026-01-02 | third rail | [3](https://bananas.openttd.org/?message=GRFs:+544d0201,+55464951,+fb300c4b "544d0201, 55464951, fb300c4b") |
 | power/turbine | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Gas Turbine | [7](https://bananas.openttd.org/?message=GRFs:+38424253,+504e53ff,+544e0101,+564e0101,+564e2b57,+57465907,+fb300c4b "38424253, 504e53ff, 544e0101, 564e0101, 564e2b57, 57465907, fb300c4b") |
 
@@ -816,6 +829,16 @@
 | role/express_freight | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Express freight | [2](https://bananas.openttd.org/?message=GRFs:+504e53ff,+fb300c4b "504e53ff, fb300c4b") |
 | role/express_passenger | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Express passenger | [6](https://bananas.openttd.org/?message=GRFs:+504d0101,+504e53ff,+544d0201,+564e0101,+57465907,+fb300c4b "504d0101, 504e53ff, 544d0201, 564e0101, 57465907, fb300c4b") |
 | role/freight | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Freight | [7](https://bananas.openttd.org/?message=GRFs:+43411223,+504d0101,+504e53ff,+544d0201,+564e0101,+57465907,+fb300c4b "43411223, 504d0101, 504e53ff, 544d0201, 564e0101, 57465907, fb300c4b") |
+| role/freight_bulk | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Bulk Car | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/freight_cereals | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Cereals | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/freight_coil | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Coil | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/freight_covered | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Covered Bulk  | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/freight_gas | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Gas Car | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/freight_goods | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Goods | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/freight_liquid | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Liquid | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/freight_lvst | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Livestock | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/freight_powder | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Powderized | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/freight_refrigidable | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Refrigidable | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
 | role/gronk | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-01-04 | Gronk! | [2](https://bananas.openttd.org/?message=GRFs:+43411223,+fb300c4b "43411223, fb300c4b") |
 | role/heavy_freight | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Heavy freight | [5](https://bananas.openttd.org/?message=GRFs:+504e53ff,+544d0201,+564e0101,+57465907,+fb300c4b "504e53ff, 544d0201, 564e0101, 57465907, fb300c4b") |
 | role/heavy_metro | [PNR-Trains](https://bananas.openttd.org/package/newgrf/504d0101) | 2026-10-04 | Metro  | [3](https://bananas.openttd.org/?message=GRFs:+504d0101,+504d0201,+fb300c4b "504d0101, 504d0201, fb300c4b") |
@@ -824,13 +847,13 @@
 | role/light_freight | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Light freight | [4](https://bananas.openttd.org/?message=GRFs:+504e53ff,+544d0201,+564e0101,+fb300c4b "504e53ff, 544d0201, 564e0101, fb300c4b") |
 | role/light_metro | [PNR-Trains](https://bananas.openttd.org/package/newgrf/504d0101) | 2026-10-04 | Light Metro     | [3](https://bananas.openttd.org/?message=GRFs:+504d0101,+504d0201,+fb300c4b "504d0101, 504d0201, fb300c4b") |
 | role/lolz | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-01-04 | Lolz | [2](https://bananas.openttd.org/?message=GRFs:+43411223,+fb300c4b "43411223, fb300c4b") |
-| role/mail | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Mail | [5](https://bananas.openttd.org/?message=GRFs:+504d0101,+504e53ff,+544d0201,+57465907,+fb300c4b "504d0101, 504e53ff, 544d0201, 57465907, fb300c4b") |
+| role/mail | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Mail | [6](https://bananas.openttd.org/?message=GRFs:+4d530222,+504d0101,+504e53ff,+544d0201,+57465907,+fb300c4b "4d530222, 504d0101, 504e53ff, 544d0201, 57465907, fb300c4b") |
 | role/metro | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-01-04 | Very High Capacity Urban | [4](https://bananas.openttd.org/?message=GRFs:+43411223,+544d0201,+564e0101,+fb300c4b "43411223, 544d0201, 564e0101, fb300c4b") |
 | role/metro_freight | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-01-04 | Urban Freight | [2](https://bananas.openttd.org/?message=GRFs:+43411223,+fb300c4b "43411223, fb300c4b") |
 | role/mixed | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Mixed | [3](https://bananas.openttd.org/?message=GRFs:+504e53ff,+57465907,+fb300c4b "504e53ff, 57465907, fb300c4b") |
 | role/mixed_class | [PNR-Trains](https://bananas.openttd.org/package/newgrf/504d0101) | 2026-10-04 | Mixed Class Coach  | [2](https://bananas.openttd.org/?message=GRFs:+504d0101,+fb300c4b "504d0101, fb300c4b") |
 | role/mixed_traffic | [PNR-Trains](https://bananas.openttd.org/package/newgrf/504d0101) | 2026-10-04 | Mixed Traffic  | [2](https://bananas.openttd.org/?message=GRFs:+504d0101,+fb300c4b "504d0101, fb300c4b") |
-| role/passenger | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Passenger | [5](https://bananas.openttd.org/?message=GRFs:+504e53ff,+50530001,+544d0201,+57465907,+fb300c4b "504e53ff, 50530001, 544d0201, 57465907, fb300c4b") |
+| role/passenger | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Passenger | [6](https://bananas.openttd.org/?message=GRFs:+4d530222,+504e53ff,+50530001,+544d0201,+57465907,+fb300c4b "4d530222, 504e53ff, 50530001, 544d0201, 57465907, fb300c4b") |
 | role/powered_unpowered_sundry | [2cc Trains In NML (Revival)](https://bananas.openttd.org/package/newgrf/564e0101) | 2026-08-22 | Powered/Unpowered Sundry | [2](https://bananas.openttd.org/?message=GRFs:+564e0101,+fb300c4b "564e0101, fb300c4b") |
 | role/prototype | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Prototype | [3](https://bananas.openttd.org/?message=GRFs:+504e53ff,+57465907,+fb300c4b "504e53ff, 57465907, fb300c4b") |
 | role/regional_passenger | [2cc Trains In NML (Revival)](https://bananas.openttd.org/package/newgrf/564e0101) | 2026-08-22 | Regional Passenger | [2](https://bananas.openttd.org/?message=GRFs:+564e0101,+fb300c4b "564e0101, fb300c4b") |
