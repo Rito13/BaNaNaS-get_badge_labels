@@ -7,6 +7,8 @@
 |-
 | _ww_livery || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-07-05 || Livery Pattern || 1 || 57465907
 |-
+| _ww_special || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Special Purpose || 1 || 57465907
+|-
 | _ww_type || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-06-10 || Type || 1 || 57465907
 |-
 | flag || [https://github.com/OpenTTD/OpenTTD/pull/13655 OpenTTD default badges] || 2025-02-27 || Country/Region || 7 || 38424253 504d0101 504d0201 504e53ff 544d0201 57465907 fb300c4b
@@ -25,9 +27,13 @@
 {| class="wikitable sortable"
 ! Label !! Introduced by !! When !! Comment !! Occurrences !! Using GRFIDs
 |-
+| _ww_livery/brbc || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || BR Blood and Custard || 1 || 57465907
+|-
 | _ww_livery/brblack || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-07-05 || BR Black || 1 || 57465907
 |-
 | _ww_livery/brblue || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-07-05 || BR Blue || 1 || 57465907
+|-
+| _ww_livery/brblue_wasp || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || BR Blue (Wasp Stripes) || 1 || 57465907
 |-
 | _ww_livery/brbluegrey || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-07-05 || BR Blue/Grey || 1 || 57465907
 |-
@@ -35,15 +41,55 @@
 |-
 | _ww_livery/brgreen || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-08-18 || BR Green || 1 || 57465907
 |-
+| _ww_livery/brgreen_fye || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || BR Green (Full Yellow Ends) || 1 || 57465907
+|-
 | _ww_livery/brgreen_yp || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-08-18 || BR Green (Yellow Warning Panel) || 1 || 57465907
 |-
+| _ww_livery/brmaroon || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || BR Maroon || 1 || 57465907
+|-
+| _ww_livery/ga || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Greater Anglia || 1 || 57465907
+|-
 | _ww_livery/intercity || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-07-05 || InterCity || 1 || 57465907
+|-
+| _ww_livery/lu || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || LU Silver || 1 || 57465907
+|-
+| _ww_livery/mml || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Midland Mainline || 1 || 57465907
 |-
 | _ww_livery/nse || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-07-05 || Network Southeast || 1 || 57465907
 |-
 | _ww_livery/overground || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-07-05 || TfL Overground || 1 || 57465907
 |-
 | _ww_livery/provincial || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-07-05 || Provincial || 1 || 57465907
+|-
+| _ww_livery/railfreight || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Railfreight Red Stripe || 1 || 57465907
+|-
+| _ww_livery/railfreight_grey || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Railfreight Grey || 1 || 57465907
+|-
+| _ww_livery/res || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Rail Express Systems || 1 || 57465907
+|-
+| _ww_livery/scotrail_saltire || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Scotrail (Saltire) || 1 || 57465907
+|-
+| _ww_livery/tfl || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || TfL White and Red || 1 || 57465907
+|-
+| _ww_livery/tfw || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Transport for Wales || 1 || 57465907
+|-
+| _ww_livery/vt || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Virgin Trains || 1 || 57465907
+|}
+
+=== _ww_special ===
+
+{| class="wikitable sortable"
+! Label !! Introduced by !! When !! Comment !! Occurrences !! Using GRFIDs
+|-
+| _ww_special/brake || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Brake Van || 1 || 57465907
+|-
+| _ww_special/buffet || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Buffet Car || 1 || 57465907
+|-
+| _ww_special/dandy || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Dandy Wagon || 1 || 57465907
+|-
+| _ww_special/driving_trailer || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Driving Trailer || 1 || 57465907
+|-
+| _ww_special/generator || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Generator Car || 1 || 57465907
 |}
 
 === _ww_type ===
@@ -51,9 +97,15 @@
 {| class="wikitable sortable"
 ! Label !! Introduced by !! When !! Comment !! Occurrences !! Using GRFIDs
 |-
+| _ww_type/freight_wagon || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Freight Wagon || 1 || 57465907
+|-
 | _ww_type/locomotive || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-06-10 || Locomotive || 1 || 57465907
 |-
+| _ww_type/mail_vehicle || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Mail Vehicle || 1 || 57465907
+|-
 | _ww_type/multiple_unit || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-06-10 || Multiple Unit || 1 || 57465907
+|-
+| _ww_type/passenger_vehicle || [https://bananas.openttd.org/package/newgrf/57465907 Wolfie's Unified UK Trains] || 2026-12-31 || Passenger Vehicle || 1 || 57465907
 |}
 
 === flag ===

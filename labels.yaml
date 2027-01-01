@@ -6151,6 +6151,14 @@ badges:
   - ''
   - 2
   - Livery Pattern
+  _ww_livery/brbc:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - BR Blood and Custard
   _ww_livery/brblack:
   - 1464228103
   - 2026
@@ -6167,6 +6175,14 @@ badges:
   - ''
   - 2
   - BR Blue
+  _ww_livery/brblue_wasp:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - BR Blue (Wasp Stripes)
   _ww_livery/brbluegrey:
   - 1464228103
   - 2026
@@ -6191,6 +6207,14 @@ badges:
   - ''
   - 2
   - BR Green
+  _ww_livery/brgreen_fye:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - BR Green (Full Yellow Ends)
   _ww_livery/brgreen_yp:
   - 1464228103
   - 2026
@@ -6199,6 +6223,22 @@ badges:
   - ''
   - 2
   - BR Green (Yellow Warning Panel)
+  _ww_livery/brmaroon:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - BR Maroon
+  _ww_livery/ga:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Greater Anglia
   _ww_livery/intercity:
   - 1464228103
   - 2026
@@ -6207,6 +6247,22 @@ badges:
   - ''
   - 2
   - InterCity
+  _ww_livery/lu:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - LU Silver
+  _ww_livery/mml:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Midland Mainline
   _ww_livery/nse:
   - 1464228103
   - 2026
@@ -6231,6 +6287,110 @@ badges:
   - ''
   - 2
   - Provincial
+  _ww_livery/railfreight:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Railfreight Red Stripe
+  _ww_livery/railfreight_grey:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Railfreight Grey
+  _ww_livery/res:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Rail Express Systems
+  _ww_livery/scotrail_saltire:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Scotrail (Saltire)
+  _ww_livery/tfl:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - TfL White and Red
+  _ww_livery/tfw:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Transport for Wales
+  _ww_livery/vt:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Virgin Trains
+  _ww_special:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Special Purpose
+  _ww_special/brake:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Brake Van
+  _ww_special/buffet:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Buffet Car
+  _ww_special/dandy:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Dandy Wagon
+  _ww_special/driving_trailer:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Driving Trailer
+  _ww_special/generator:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Generator Car
   _ww_type:
   - 1464228103
   - 2026
@@ -6239,6 +6399,14 @@ badges:
   - ''
   - 2
   - Type
+  _ww_type/freight_wagon:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Freight Wagon
   _ww_type/locomotive:
   - 1464228103
   - 2026
@@ -6247,6 +6415,14 @@ badges:
   - ''
   - 2
   - Locomotive
+  _ww_type/mail_vehicle:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Mail Vehicle
   _ww_type/multiple_unit:
   - 1464228103
   - 2026
@@ -6255,6 +6431,14 @@ badges:
   - ''
   - 2
   - Multiple Unit
+  _ww_type/passenger_vehicle:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 2
+  - Passenger Vehicle
   attribute:
   - 1447952641
   - 2026
@@ -22712,6 +22896,14 @@ badges:
   - ''
   - 0
   - Freight/Refrigidable
+  role/fun:
+  - 1464228103
+  - 2026
+  - 12
+  - 31
+  - ''
+  - 0
+  - Fun
   role/gronk:
   - 1128337955
   - 2026
