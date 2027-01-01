@@ -839,6 +839,7 @@
 | role/freight_lvst | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Livestock | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
 | role/freight_powder | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Powderized | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
 | role/freight_refrigidable | [Hungarian MAV-SET 2](https://bananas.openttd.org/package/newgrf/4d530222) | 2026-12-21 | Freight/Refrigidable | [1](https://bananas.openttd.org/?message=GRFs:+4d530222 "4d530222") |
+| role/fun | [Wolfie's Unified UK Trains](https://bananas.openttd.org/package/newgrf/57465907) | 2026-12-31 | Fun | [1](https://bananas.openttd.org/?message=GRFs:+57465907 "57465907") |
 | role/gronk | [Iron Horse 4 (Trains)](https://bananas.openttd.org/package/newgrf/43411223) | 2026-01-04 | Gronk! | [2](https://bananas.openttd.org/?message=GRFs:+43411223,+fb300c4b "43411223, fb300c4b") |
 | role/heavy_freight | [OpenTTD default badges](https://github.com/OpenTTD/OpenTTD/pull/13655) | 2025-02-27 | Heavy freight | [5](https://bananas.openttd.org/?message=GRFs:+504e53ff,+544d0201,+564e0101,+57465907,+fb300c4b "504e53ff, 544d0201, 564e0101, 57465907, fb300c4b") |
 | role/heavy_metro | [PNR-Trains](https://bananas.openttd.org/package/newgrf/504d0101) | 2026-10-04 | Metro  | [3](https://bananas.openttd.org/?message=GRFs:+504d0101,+504d0201,+fb300c4b "504d0101, 504d0201, fb300c4b") |
